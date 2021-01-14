@@ -11,7 +11,7 @@ The methods we're about to compare in this project are all ran on the same six D
 ##### Tested on:
 
 -  **Operating System:** Windows 10 pro 64-bit
--  **System Model: **HP EliteBook 840 G3
+-  **System Model:** HP EliteBook 840 G3
 -  **Processor:** Intel(R) Core(TM) i5-6300U @ 2.40GHz, (4 CPUs), ~2.5GHz
 -  **Memory:** 16384MB RAM
 
