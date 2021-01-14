@@ -5,9 +5,9 @@ Our project consists of three parts. In the first and second parts of this proje
 In the third part of this project we will be comparing runtimes for our graph related libraries.
 We will be comparing what we coded with Python and previously with Java to the Python library Networkx.
 The methods we're about to compare in this project are all ran on the same six Directed Weighted Graphs and these methods are:
-* [shortest_path()](https://github.com/IlanShiyevich/Introduction-to-Programming-Systems/wiki/Shortest-Path-Comparison) - Finds the shortest path between two nodes(src & dest) taking into account the weight of the edges between them.
-* [connected_component()](https://github.com/IlanShiyevich/Introduction-to-Programming-Systems/wiki/Connected-Component-Comparison)-Comparison) - Finds the Strongly Connected Component(SCC) that some node id1 is a part of.
-* [connected_components()](https://github.com/IlanShiyevich/Introduction-to-Programming-Systems/wiki/Connected-Component(s)-Comparison) - Finds all the Strongly Connected Component(SCC) in the graph.
+* [shortest_path()](https://github.com/HelenYunes/OOP_Ex3/wiki/Shortest-Path-Comparison) - Finds the shortest path between two nodes(src & dest) taking into account the weight of the edges between them.
+* [connected_component()](https://github.com/HelenYunes/OOP_Ex3/wiki/Connected-Component-Comparison) - Finds the Strongly Connected Component(SCC) that some node id1 is a part of.
+* [connected_components()](https://github.com/HelenYunes/OOP_Ex3/wiki/Connected-Component(s)-Comparison) - Finds all the Strongly Connected Component(SCC) in the graph.
 
 Each test is performed and ran with JetBrains ide's(Integrated development environment), PyCharm for python and IntelliJ for Java.  
 The sizes of the graphs we're testing are(V - Veracities, E - Edges):
