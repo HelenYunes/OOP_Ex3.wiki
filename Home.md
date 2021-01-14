@@ -14,6 +14,7 @@ The methods we're about to compare in this project are all ran on the same six D
 -  **System Model: **HP EliteBook 840 G3
 -  **Processor:** Intel(R) Core(TM) i5-6300U @ 2.40GHz, (4 CPUs), ~2.5GHz
 -  **Memory:** 16384MB RAM
+
 Each test is performed and ran with JetBrains ide's(Integrated development environment), PyCharm for python and IntelliJ for Java.  
 The sizes of the graphs we're testing are(V - Veracities, E - Edges):
 - 10V | 80E
