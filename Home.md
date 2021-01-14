@@ -1,4 +1,8 @@
-In this project we'll be comparing runtimes for our graph related libraries.
+
+## Welcome to the wiki of our project!
+
+Our project consists of three parts. In the first and second parts of this project we built the data structure of weighted directed graph and implemented algorithms on this graph.
+In the third part of this project we will be comparing runtimes for our graph related libraries.
 We will be comparing what we coded with Python and previously with Java to the Python library Networkx.
 The methods we're about to compare in this project are all ran on the same six Directed Weighted Graphs and these methods are:
 * [shortest_path()](https://github.com/IlanShiyevich/Introduction-to-Programming-Systems/wiki/Shortest-Path-Comparison) - Finds the shortest path between two nodes(src & dest) taking into account the weight of the edges between them.
@@ -31,3 +35,6 @@ NetworkX is a Python package for the creation, manipulation, and study of the st
 [source](https://github.com/networkx/networkx.git) | [website](https://networkx.org/)
 
 ![netwrokx](https://pyviz-dev.github.io/pyviz/assets/networkx.png)
+
+ 
+
