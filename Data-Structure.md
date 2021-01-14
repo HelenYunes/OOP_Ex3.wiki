@@ -1,9 +1,9 @@
-###DiGraph class:
+### DiGraph class:
 
 This class represents a directed weighted graph. This class can create a directional and weighted graphs and add or remove nodes or edges on a given graph. The DiGraph class implements the GraphInterface  interface.
 Each graph has a 3 dictionary: the first is a dictionary of all the nodes in the graph, each node is represented using a pair (node_id, NodeData), the second is a dictionary of all the nodes connected to (into) node_id , each node is represented using a pair (other_node_id, weight) and the last is a dictionary of all the nodes connected from node_id , each node is represented using a pair (other_node_id, weight).
 
-###GraphAlgo class:
+### GraphAlgo class:
 
 This class implements GraphAlgoInterface and represents an directed (positive) Weighted Graph Theory algorithms including:
 
